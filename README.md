@@ -107,12 +107,8 @@ Spotify-Data-Analysis/
 - More advanced visualizations
 - Predict song popularity using Machine Learning
 
----
 
-## 👩‍💻 Author
 
-**Cocoa**
 
-Learning Data Science | AI & ML | Python | SQL | Data Analytics
 
-⭐ If you found this project interesting, consider giving it a star!
+
